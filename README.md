@@ -26,7 +26,3 @@ Developer at **[Celestial Network](https://discord.gg/celestialnetwork)**
 - Backend services and infrastructure
 
 <br>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aumburh&theme=github-dark&hide_border=true" />
-</p>
