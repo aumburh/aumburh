@@ -8,10 +8,6 @@ Currently working with **Vue, TypeScript, MongoDB, and Kotlin**.
 
 I care about clean code, performance, and building software people actually use.
 
-### Currently
-
-Developer at **[Celestial Network](https://discord.gg/celestialnetwork)**
-
 ### Tech
 
 <p align="center">
